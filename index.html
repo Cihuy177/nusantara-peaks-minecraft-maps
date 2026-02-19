@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nusantara Peaks – Minecraft Map Store</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#0f172a;
+  color:#e5e7eb;
+}
+header{
+  background:linear-gradient(135deg,#14532d,#166534);
+  padding:60px 20px;
+  text-align:center;
+}
+header h1{margin:0;font-size:2.5rem}
+header p{margin-top:10px;color:#d1fae5}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+.product{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+
+.card{
+  background:#020617;
+  border-radius:16px;
+  padding:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.4);
+  display:flex;
+  flex-direction:column;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 40px rgba(0,0,0,.6);
+}
+
+/* gambar + badge */
+.img-wrap{
+  position:relative;
+  margin-bottom:12px;
+}
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:12px;
+  display:block;
+}
+
+.badge{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:#22c55e;
+  color:#052e16;
+  padding:5px 12px;
+  font-size:12px;
+  font-weight:700;
+  border-radius:999px;
+}
+
+.card h3{
+  margin:8px 0 6px;
+}
+.card p{
+  font-size:14px;
+  line-height:1.5;
+  margin:0 0 12px;
+  color:#cbd5f5;
+}
+
+.price{
+  font-size:1.4rem;
+  font-weight:bold;
+  color:#22c55e;
+  margin-top:auto;
+}
+
+.btn{
+  display:block;
+  text-align:center;
+  margin-top:10px;
+  padding:12px 0;
+  background:#22c55e;
+  color:#052e16;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.btn.secondary{
+  background:#0ea5e9;
+}
+
+.btn:hover{
+  filter:brightness(1.1);
+}
+@media (max-width:640px){
+  .product{
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:16px;
+  }
+  .card img{height:140px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Nusantara Peaks Minecraft Maps</h1>
+  <p>Koleksi map gunung Indonesia • Realistis • Bisa didaki</p>
+</header>
+
+<section class="container">
+<h2>🌋 Koleksi Map Gunung</h2>
+
+<div class="product">
+
+<!-- Merbabu -->
+<div class="card">
+  <div class="img-wrap">
+    <img src="https://i.imgur.com/da02A9Z.jpeg" alt="Gunung Merbabu">
+    <span class="badge">Taman Nasional</span>
+  </div>
+  <h3>Gunung Merbabu</h3>
+  <p>Map Gunung Merbabu skala 1:5 dengan detail kontur realistis, sabana luas, serta jalur pendakian populer seperti Selo, Thekelan, Suwanting, dan Timboa. Cocok untuk eksplorasi dan survival.</p>
+  <div class="price">Rp 200.000</div>
+  <a href="https://shopee.co.id/product/89813324/52806239662?d_id=c592d&uls_trackid=54vcbsgp02un&utm_content=FvSaPK55HivrHZLjsefciQQaPAf" class="btn" target="_blank">Lihat di Shopee</a>
+  <a href="#sejarah-merbabu" class="btn secondary">Lihat Sejarah</a>
+</div>
+
+<!-- Bromo -->
+<div class="card">
+  <div class="img-wrap">
+    <img src="https://i.imgur.com/aemkVr2.jpeg" alt="Gunung Bromo">
+    <span class="badge">Taman Nasional</span>
+  </div>
+  <h3>Gunung Bromo</h3>
+  <p>Map Gunung Bromo skala 1:2 yang mencakup lautan pasir, kaldera Tengger, serta gunung-gunung di sekitarnya. Memberikan pengalaman eksplorasi khas TNBTS secara luas dan imersif.</p>
+  <div class="price">Rp 315.000</div>
+  <a href="#" class="btn">Lihat di Shopee</a>
+  <a href="#sejarah-bromo" class="btn secondary">Lihat Sejarah</a>
+</div>
+
+<!-- Slamet -->
+<div class="card">
+  <div class="img-wrap">
+    <img src="https://i.imgur.com/HW2Jppo.jpeg" alt="Gunung Slamet">
+  </div>
+  <h3>Gunung Slamet</h3>
+  <p>Map Gunung Slamet skala 1:5 dengan bentuk kerucut besar dan kontur ekstrem, cocok untuk tantangan pendakian panjang serta eksplorasi gunung tertinggi di Jawa Tengah.</p>
+  <div class="price">Rp 325.000</div>
+  <a href="#" class="btn">Lihat di Shopee</a>
+  <a href="#sejarah-slamet" class="btn secondary">Lihat Sejarah</a>
+</div>
+
+<!-- Lawu -->
+<div class="card">
+  <div class="img-wrap">
+    <img src="https://i.imgur.com/fKAe4pZ.jpeg" alt="Gunung Lawu">
+  </div>
+  <h3>Gunung Lawu</h3>
+  <p>Map Gunung Lawu skala 1:5 yang menghadirkan nuansa gunung tua penuh sejarah, hutan lebat, jalur pendakian klasik, dan suasana mistis khas Lawu.</p>
+  <div class="price">Rp 359.000</div>
+  <a href="#" class="btn">Lihat di Shopee</a>
+  <a href="#sejarah-lawu" class="btn secondary">Lihat Sejarah</a>
+</div>
+
+<!-- Rinjani -->
+<div class="card">
+  <div class="img-wrap">
+    <img src="https://i.imgur.com/aUWiTI5.jpeg" alt="Gunung Agung">
+    <span class="badge">Taman Nasional</span>
+  </div>
+  <h3>Gunung Rinjani</h3>
+  <p>Map Gunung Agung skala 1:5 dengan medan vulkanik di Letter E nya, Jalur Letter E yang terjal sangat menantang, dan lanskap megah dengan view Danau Segara Anak di puncak.</p>
+  <div class="price">Rp 215.000</div>
+  <a href="#" class="btn">Lihat di Shopee</a>
+  <a href="#sejarah-agung" class="btn secondary">Lihat Sejarah</a>
+</div>
+
+</div>
+</section>
+
+</body>
+</html>
